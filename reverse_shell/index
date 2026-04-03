@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SKCT | e-HALL-TICKET LOGIN</title>
+<link rel="stylesheet" href="css/reset.css">
+<link rel='stylesheet prefetch' href='http://apps.skct.edu.in:502/assets/log/login.css'>
+<link rel='stylesheet prefetch' href='http://apps.skct.edu.in:502/assets/log/login_font.css'>
+<link rel="stylesheet" href="http://apps.skct.edu.in:502/assets/log/log_style.css">
+<link rel="stylesheet" href="http://apps.skct.edu.in:502/assets/Css/JqueryDatePicker.css">
+</head>
+
+<body>
+
+<!-- Mixins--> 
+<!-- Pen Title-->
+
+<div class="container-fluid" align="center">
+<div class="col-md-12">
+<img src="http://apps.skct.edu.in:502/assets/pics/logo.png" class="img-responsive">
+</div>
+</div>
+<p>&nbsp;</p>
+<div class="container">
+  <div class="card"></div>
+  <div class="card">
+    <h1 class="title">Hall-Ticket Login</h1>
+      <form action="http://apps.skct.edu.in:502/index.php/Verifylogin" method="post" accept-charset="utf-8">
+<input type="hidden" name="csrf_test_name" value="8e7f6f8d2db0142df37ad69ca53f4ce2" style="display:none;" />
+      <div class="input-container">
+        <input type="text" id="Srollno" name="Srollno" required="required"/>
+        <label for="Username">REGISTER NO</label>
+        <div class="bar"></div>
+      </div>
+      <div class="input-container">
+        <input type="password" id="Password" name="Password" required="required"/>
+        <label for="Password">PASSWORD</label>
+        <div class="bar"></div>
+      </div> 
+      <div class="button-container">
+        <button type="submit">GO</button>
+              </div>
+    </form>
+  </div>
+</div>
+<script src='http://apps.skct.edu.in:502/assets/log/jquery.js'></script> 
+<script src="http://apps.skct.edu.in:502/assets/log/login_index.js"></script>
+<script src="http://apps.skct.edu.in:502/assets/js/JqueryDatePicker.js"></script>
+</body>
+</html>
+
+ <script>
+    $( function() {
+    $( "#Passwordssss" ).datepicker({
+      changeMonth: true,
+      changeYear: true,
+	  yearRange: '1975:2005',
+	  duration: "medium",
+    });
+	$( "#Passwordss" ).datepicker( "option", "showAnim", "clip" );
+  } );
+  </script>
